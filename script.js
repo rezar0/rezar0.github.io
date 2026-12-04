@@ -16,10 +16,18 @@ document.addEventListener("DOMContentLoaded", function() {
   if (!element) return; // Only the homepage has the typing effect
 
   let phrases = [
-      { text: "SEO wizard 🧙", font: "'Courier New', Courier, monospace" },
-      { text: "Digital polymath", font: "'Times New Roman', Times, serif" },
+      { text: "Former horse herder 🐴", font: "'Courier New', Courier, monospace" },
+      { text: "Trivia night ringer", font: "'Times New Roman', Times, serif" },
       { text: "Cross-department wrangler", font: "'Arial', sans-serif" },
-      { text: "Former staff writer", font: "'Times New Roman', Times, serif" },
+      { text: "Welsh apple picker 🍎", font: "'Courier New', Courier, monospace" },
+      { text: "Professional question asker", font: "'Times New Roman', Times, serif" },
+      { text: "D&D enthusiast 🎲", font: "'Arial', sans-serif" },
+      { text: "SEO wizard 🧙", font: "'Courier New', Courier, monospace" },
+      { text: "Historic house rebuilder", font: "'Times New Roman', Times, serif" },
+      { text: "AmeriCorps alum", font: "'Arial', sans-serif" },
+      { text: "Former staff writer", font: "'Courier New', Courier, monospace" },
+      { text: "Certified English teacher", font: "'Times New Roman', Times, serif" },
+      { text: "Digital polymath", font: "'Arial', sans-serif" },
       { text: "Lover of pasta", font: "'Arial', sans-serif" }
   ];
 
@@ -52,13 +60,13 @@ document.addEventListener("DOMContentLoaded", function() {
 
   function type() {
       isEnd = false;
-      element.innerHTML = currentPhrase.join('');
+      element.textContent = currentPhrase.join('');
       element.style.fontFamily = phrases[phraseIndex].font;
 
       if (!isDeleting && letterIndex <= phrases[phraseIndex].text.length) {
           currentPhrase.push(phrases[phraseIndex].text[letterIndex]);
           letterIndex++;
-          element.innerHTML = currentPhrase.join('');
+          element.textContent = currentPhrase.join('');
       }
 
       if (isDeleting && letterIndex <= phrases[phraseIndex].text.length) {
