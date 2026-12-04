@@ -54,3 +54,44 @@
 .case-quote figcaption {
     margin-top: 8px;
 }
+
+.home .more h2 {
+    margin-bottom: 8px;
+}
+
+.more details {
+    border-top: 1px solid #d9d9d6;
+}
+
+.more details[open] {
+    padding-bottom: 24px;
+}
+
+.more summary {
+    padding: 16px 0;
+    cursor: pointer;
+}
+
+.more summary h3 {
+    display: inline;
+    font-size: 18px;
+}
+
+.more summary .result-figure {
+    display: block;
+    margin-left: 18px;
+    font-size: 16px;
+}
+
+.more summary:hover h3 {
+    text-decoration: underline;
+}
+
+.more summary:focus-visible {
+    outline: 3px solid #b892ff;
+    outline-offset: 2px;
+}
+
+.more details h4:first-of-type {
+    margin-top: 0;
+}

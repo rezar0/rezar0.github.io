@@ -9,11 +9,11 @@
     <link rel="icon" type="image/png" href="/images/titleImage.png"/>
     <link rel="canonical" href="https://zakkillermann.com/portfolio/">
     <title>Portfolio | Zak Killermann, Product Manager</title>
-    <meta name="description" content="Product case studies from Zak Killermann: WhatsApp signup, student data privacy and authentication at Quizlet, and revenue and cost wins at Finder.">
+    <meta name="description" content="Product case studies from Zak Killermann: WhatsApp signup, experimentation and authentication at Quizlet, and revenue and cost wins at Finder.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://zakkillermann.com/portfolio/">
     <meta property="og:title" content="Portfolio | Zak Killermann, Product Manager">
-    <meta property="og:description" content="WhatsApp signup, student data privacy and authentication at Quizlet, and revenue and cost wins at Finder.">
+    <meta property="og:description" content="WhatsApp signup, experimentation and authentication at Quizlet, and revenue and cost wins at Finder.">
     <meta property="og:image" content="https://zakkillermann.com/images/headshot.jpg">
 </head>
 <body>
@@ -39,7 +39,7 @@
 
         <section class="home-card company" id="quizlet">
             <h2>Quizlet</h2>
-            <p>I joined to work on SEO, helping launch tools that improved hundreds of thousands of pages, then moved into product. As a Product Manager I led signup, login, recovery and account controls across web and mobile.</p>
+            <p>As a Product Manager, I owned the roadmap for signup, login, recovery and account controls across web and mobile, after first leading SEO strategy for Expert Solutions.</p>
         </section>
 
         <article class="home-card case" id="whatsapp">
@@ -49,47 +49,99 @@
             <p>Signup is where every Quizlet account begins, so a new way to join had to work for people in every market, on every platform.</p>
             <h4>What I did</h4>
             <ul>
-                <li>Led product for WhatsApp signup from zero to launch.</li>
-                <li>Shipped it on Quizlet.com and the iOS and Android apps.</li>
-                <li>Rolled it out in all 25+ global markets, in dozens of languages.</li>
+                <li>Led the 0-to-1 launch of WhatsApp signup, from concept through global release.</li>
+                <li>Shipped across Quizlet.com, iOS and Android.</li>
+                <li>Scaled to all 25+ global markets in dozens of languages.</li>
             </ul>
             <h4>The result</h4>
-            <p>Net new signups rose by more than 20%. The launch also laid the groundwork for future multi-factor authentication and account recovery upgrades.</p>
+            <p>Increased net new signups by more than 20% and laid the groundwork for multi-factor authentication and account recovery upgrades.</p>
         </article>
 
-        <article class="home-card case" id="privacy">
-            <h3>Preparing for school data privacy agreements</h3>
-            <p class="result-figure">COPPA and FERPA compliance</p>
+        <article class="home-card case" id="testing">
+            <h3>Testing a new signup method market by market</h3>
+            <p class="result-figure">From a simple demand test to a phased rollout</p>
             <h4>The problem</h4>
-            <p>Quizlet planned to sign data privacy agreements with school systems nationwide. That meant changing how student data was handled, as well as the paperwork.</p>
+            <p>The project began as phone number signup and shifted to WhatsApp partway through. Before building for every market, we needed to know whether people wanted it and whether it would bring in new signups.</p>
             <h4>What I did</h4>
             <ul>
-                <li>Led product and shaped the approach to handling standard agreements.</li>
-                <li>Worked out the structural changes needed in Quizlet's data flows to support them.</li>
-                <li>Worked with legal counsel to stay compliant with COPPA and FERPA.</li>
+                <li>Validated demand with a &ldquo;false door&rdquo; test before committing to a full build.</li>
+                <li>Launched and managed an A/B test of the live signup flow in two very different markets.</li>
+                <li>Drove the go/no-go process for expansion, backed by data science validation.</li>
+                <li>Diagnosed a mobile tracking gap that hid most users' countries, shaping the fix for the next phase.</li>
+                <li>Led the rollout plan from two markets to three more, then worldwide.</li>
+                <li>Distilled project lessons on scope, design handoff and feature flags into a team retrospective.</li>
             </ul>
             <h4>The result</h4>
-            <p>A defined approach, covering both the agreements and the data flows behind them, for the planned launch.</p>
+            <p>Delivered a statistically significant signup lift in one market and a neutral result in the other, matching the demand test. The phased rollout that followed reached 25+ markets and increased net new signups by more than 20%.</p>
         </article>
 
         <article class="home-card case" id="authentication">
             <h3>Planning the future of authentication</h3>
-            <p class="result-figure">A 2+ year migration plan</p>
+            <p class="result-figure">Three finalists, one ranked recommendation</p>
             <h4>The problem</h4>
-            <p>Quizlet's login ran on an in-house system inside its main codebase, and the company was considering a move to a third-party identity provider.</p>
+            <p>Quizlet's login was built into its main codebase, which made it harder to change and extend. Moving to a third-party identity provider could fix that, but login touches every user, every app and every partner integration, so a wrong choice would be expensive to undo.</p>
             <h4>What I did</h4>
             <ul>
-                <li>Ran a full evaluation of identity vendors.</li>
-                <li>Ranked the options and made a recommendation.</li>
-                <li>Coordinated across teams to map the key steps of a project lasting more than two years.</li>
+                <li>Led an end-to-end evaluation of third-party identity providers, narrowing the field to three finalists.</li>
+                <li>Defined the decision criteria: student privacy law, data storage, partner sign-in, migration effort, mobile app compatibility, support quality and cost at scale.</li>
+                <li>Authored detailed RFP questions for each finalist, built to expose real-world behavior behind the marketing claims.</li>
+                <li>Mapped each finalist against Quizlet's migration plan and future customer data needs to surface gaps early.</li>
+                <li>Drove the consolidation of a complete requirements list, covering both existing login features and new requests.</li>
+                <li>Scoped early work to separate login and user data from the main codebase, and created an onboarding guide to bring engineers up to speed.</li>
+                <li>Built the migration timeline and coordinated the key steps across teams.</li>
             </ul>
+            <h4>The trade-offs</h4>
+            <p>The best-known provider isn't automatically the best fit. An education company has to weigh student privacy rules and school integrations as heavily as features and price, and some options that look strong on paper fall short on those must-haves. I separated hard requirements from preferences first, so the ranking rested on what Quizlet couldn't compromise on.</p>
             <h4>The result</h4>
-            <p>A complete vendor evaluation, a ranked recommendation and a step-by-step plan for the move.</p>
+            <p>Delivered a ranked recommendation, the reasoning behind it and a step-by-step migration plan, giving leadership and engineering a clear basis for the decision.</p>
         </article>
+
+        <section class="home-card more" aria-labelledby="more-heading">
+            <h2 id="more-heading">More from Quizlet</h2>
+            <details class="case" id="privacy">
+                <summary><h3>Preparing for school data privacy agreements</h3> <span class="result-figure">COPPA and FERPA compliance</span></summary>
+                <h4>The problem</h4>
+                <p>Quizlet planned to sign data privacy agreements with school systems nationwide. That meant changing how student data was handled, as well as the paperwork.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Led product strategy for supporting standard data privacy agreements at scale.</li>
+                    <li>Defined the structural data flow changes required to support them.</li>
+                    <li>Partnered with legal counsel to maintain COPPA and FERPA compliance.</li>
+                </ul>
+                <h4>The result</h4>
+                <p>Delivered the product approach for a planned nationwide launch, covering both the agreements and the data flows behind them.</p>
+            </details>
+            <details class="case" id="backup-email">
+                <summary><h3>Designing a backup email for account recovery</h3> <span class="result-figure">Small feature, many edge cases</span></summary>
+                <h4>The problem</h4>
+                <p>People lose access to old email addresses, especially school ones, and can get locked out of their accounts. A second email gives them another way back in.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Defined the end-to-end requirements for adding and confirming a backup email.</li>
+                    <li>Resolved complex account conflicts, including addresses already in use elsewhere.</li>
+                    <li>Reduced build scope by reusing the existing confirmation system.</li>
+                </ul>
+                <h4>The result</h4>
+                <p>Delivered an engineering-ready epic with seven scoped tickets.</p>
+            </details>
+            <details class="case" id="seo">
+                <summary><h3>Improving study content for search</h3> <span class="result-figure">Hundreds of thousands of pages</span></summary>
+                <h4>The problem</h4>
+                <p>Quizlet's Expert Solutions pages answer questions students search for every day, but there were far too many to improve by hand.</p>
+                <h4>What I did</h4>
+                <ul>
+                    <li>Owned SEO strategy for long-form Expert Solutions content.</li>
+                    <li>Launched programmatic optimization tools with Content, Product and Engineering.</li>
+                    <li>Led cross-functional improvements to internal linking, structured data and high-intent search targeting.</li>
+                </ul>
+                <h4>The result</h4>
+                <p>Scaled optimization across hundreds of thousands of pages and drove growth in high-intent organic traffic.</p>
+            </details>
+        </section>
 
         <section class="home-card company" id="finder">
             <h2>Finder</h2>
-            <p>I started as a staff writer, learned to code and grew into a technical role connecting publishing, product and engineering for the crypto, stock trading and money transfer sections.</p>
+            <p>I advanced from staff writer to leading technical product initiatives across crypto, stock trading and money transfers, bridging publishing, product and engineering.</p>
         </section>
 
         <article class="home-card case" id="geofencing">
@@ -99,12 +151,12 @@
             <p>Finder was winding down more than 20 country sites and sending their visitors to the US site. The US site was only set up to earn revenue from US visitors, so that traffic was about to be lost.</p>
             <h4>What I did</h4>
             <ul>
-                <li>Came up with a geofencing approach that showed international visitors relevant offers without changing the US experience or putting US compliance at risk.</li>
-                <li>Built the front-end proof of concept myself and rolled it out to 90% of US pages.</li>
-                <li>Worked with product and engineering to hand it over, so they could build it into the main tech stack.</li>
+                <li>Conceived a geofencing strategy that monetized international visitors while protecting the US experience and compliance.</li>
+                <li>Built the front-end proof of concept and rolled it out to 90% of US pages.</li>
+                <li>Led the handoff to Product and Engineering for integration into the core tech stack.</li>
             </ul>
             <h4>The result</h4>
-            <p>The US site earned more than $30K a month on average from global visitors.</p>
+            <p>Captured more than $30K a month on average in revenue that would otherwise have been lost.</p>
             <figure class="case-quote">
                 <blockquote>&ldquo;Not only did he define the approach, he built it and, working with the wider team, implemented it out across thousands of pages.&rdquo;</blockquote>
                 <figcaption>Adrian Tomkins, Group Product Manager, Finder.com</figcaption>
@@ -118,13 +170,13 @@
             <p>Finder's crypto, stock trading and money transfer sections covered tens of thousands of pages across several markets, run by a lean team working with colleagues in Sydney, London, New York and Denver.</p>
             <h4>What I did</h4>
             <ul>
-                <li>Co-led the launch of large &ldquo;How to&rdquo; series, such as how to buy a given stock or send money to a given country, that updated automatically from multiple data sources.</li>
-                <li>Designed internal tools and data integrations so editors could publish more without adding headcount.</li>
-                <li>Kept finding ways to cut server and data processing costs, through server optimization and workflow automation.</li>
-                <li>Combined overlapping tools and processes into simpler versions, with clear documentation for teams worldwide.</li>
+                <li>Co-led the launch of large-scale &ldquo;How to&rdquo; series, such as how to buy a given stock or send money to a given country, powered by automated data from multiple sources.</li>
+                <li>Designed internal tools and data integrations that scaled publishing without adding headcount.</li>
+                <li>Cut server and data processing costs through server optimization and workflow automation.</li>
+                <li>Consolidated overlapping tools and processes into streamlined, documented versions for global teams.</li>
             </ul>
             <h4>The result</h4>
-            <p>The &ldquo;How to&rdquo; pages became top revenue drivers in their sections. Separately, the cost work saved more than $200K a month on average.</p>
+            <p>Saved more than $200K a month on average. The &ldquo;How to&rdquo; series became top revenue drivers in their sections.</p>
             <figure class="case-quote">
                 <blockquote>&ldquo;I could always share a problem and rely on Zak to come back with a solution that would scale over time.&rdquo;</blockquote>
                 <figcaption>Nicole Tang, Senior Program Manager, Finder.com</figcaption>
