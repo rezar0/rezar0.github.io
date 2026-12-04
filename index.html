@@ -5,17 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="/images/titleImage.png"/>
-    <title>Hi, I'm Zak</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="canonical" href="https://zakkillermann.com/">
+    <title>Zak Killermann | Product Manager, Identity &amp; Growth</title>
+    <meta name="description" content="Zak Killermann is a Product Manager with 5+ years of experience across identity, growth and monetization. See case studies and resume.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zakkillermann.com/">
+    <meta property="og:title" content="Zak Killermann | Product Manager, Identity &amp; Growth">
+    <meta property="og:description" content="Product Manager with 5+ years of experience across identity, growth and monetization.">
+    <meta property="og:image" content="https://zakkillermann.com/images/headshot.jpg">
+    <meta name="twitter:card" content="summary">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Zak Killermann",
+        "jobTitle": "Product Manager",
+        "url": "https://zakkillermann.com/",
+        "image": "https://zakkillermann.com/images/headshot.jpg",
+        "sameAs": ["https://www.linkedin.com/in/zak-killermann/"]
+    }
+    </script>
 </head>
 <body>
     <header class="menu-banner">
         <div class="menu-0"><a href="/" class="menu-link">Zak Killermann</a></div>
         <nav class="menu-items" id="menu-items" aria-expanded="false">
-            <a href="/references" class="menu-link">References</a>
-            <!--<a href="/portfolio" class="menu-link">Portfolio</a> -->
+            <a href="/portfolio" class="menu-link">Portfolio</a>
             <a href="https://www.linkedin.com/in/zak-killermann/" target="_blank" class="menu-link">LinkedIn</a>
             <a href="/images/ZakKillermannResume.pdf" class="menu-link" target="_blank">Resume</a>
-            <a href="https://linktr.ee/killermann" class="menu-link">Contact me</a>
+            <a href="mailto:zakkillermann@gmail.com" class="menu-link">Contact me</a>
         </nav>
         <button class="hamburger-menu nav-toggle" aria-controls="menu-items" aria-expanded="false" aria-label="Toggle menu">
             <span class="bar"></span>
@@ -23,20 +42,45 @@
             <span class="bar"></span>
         </button>
     </header>
-    <div class="main-container">
-        <div class="profile-container">
-            <div class="profile-header">
-                <img src="images/headshot.jpg" alt="Zak's Headshot" class="profile-headshot">
-                <h2>Hi, I'm Zak</h2>
+    <main class="home">
+        <section class="home-card intro">
+            <img src="images/headshot.jpg" alt="Zak Killermann" class="intro-photo" width="180" height="180">
+            <div>
+                <p class="intro-hello">Hi, I'm Zak</p>
+                <h1>Product Manager for identity, growth and scalable systems</h1>
+                <p class="intro-summary">I've spent 5+ years building products across signup and login, growth and monetization. I started as a staff writer and worked my way into product, and I still like getting into the technical details.</p>
+                <p class="intro-also" aria-hidden="true">Also: <span id="typing-effect"></span></p>
+                <div class="intro-actions">
+                    <a href="/images/ZakKillermannResume.pdf" target="_blank" class="button button-main">View resume</a>
+                    <a href="mailto:zakkillermann@gmail.com" class="button">Email me</a>
+                </div>
             </div>
-            <p id="typing-effect"></p>
-            <div class="profile-menu">
-                <a href="/references">Read some references</a>
-                <!--<a href="/portfolio" class="menu-link">Portfolio</a> -->
-                <a href="https://linktr.ee/killermann" class="menu-link-contact">Contact me</a>
+        </section>
+
+        <section class="home-card" aria-labelledby="results-heading">
+            <h2 id="results-heading">Selected work</h2>
+            <div class="results">
+                <div>
+                    <p class="result-figure"><a href="/portfolio/#whatsapp">20%+ more signups</a></p>
+                    <p>at Quizlet, from launching WhatsApp signup on web, iOS and Android in 25+ markets.</p>
+                </div>
+                <div>
+                    <p class="result-figure"><a href="/portfolio/#geofencing">$30K+ a month</a></p>
+                    <p>in new revenue at Finder, from a geofencing system that monetized global traffic on the US site.</p>
+                </div>
+                <div>
+                    <p class="result-figure"><a href="/portfolio/#scaling">$200K+ a month</a></p>
+                    <p>in lower server and processing costs at Finder, through optimization and automation.</p>
+                </div>
             </div>
-        </div>
-    </div>
+        </section>
+
+        <section class="home-card quote">
+            <blockquote>&ldquo;Zak Killermann is the bridge between Product &amp; Marketing that every company dreams of.&rdquo;</blockquote>
+            <p>Zak Ali, Head of Growth - US, Finder.com</p>
+            <a href="https://www.linkedin.com/in/zak-killermann/details/recommendations/" target="_blank">Read more recommendations on LinkedIn</a>
+        </section>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>

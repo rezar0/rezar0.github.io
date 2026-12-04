@@ -17,8 +17,8 @@ body {
     padding: 0;
     height: 100vh;
     background-color: #E7DECD;
-    background-image: url('/images/backgroundImage.jpg');
-    background-size: 300px 300px;
+    background-image: linear-gradient(rgba(231, 222, 205, 0.75), rgba(231, 222, 205, 0.75)), url('/images/backgroundImage.jpg');
+    background-size: auto, 300px 300px;
 }
 
 .main-container {
@@ -86,7 +86,7 @@ body {
     background-color: #fff;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
     z-index: 5;
-    background-color: #484a47;
+    background-color: #2f312e;
     height: 40px;
 }
 
@@ -94,7 +94,7 @@ body {
     display: flex;
     gap: 20px;
     padding-right: 20px;
-    background-color: #484a47;
+    background-color: #2f312e;
 }
 
 .nav-toggle {
@@ -109,7 +109,7 @@ body {
         top: 100%;
         left: 0;
         width: 100%;
-        background-color: #484a47;
+        background-color: #2f312e;
         border-top: 1px solid #ccc;
     }
 
@@ -152,7 +152,7 @@ body {
     color: #b892ff;
     font-weight: bold;
     padding: 10px;
-    background-color: #484a47;
+    background-color: #2f312e;
 }
 
 .menu-link-contact {

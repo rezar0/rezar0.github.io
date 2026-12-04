@@ -8,21 +8,30 @@ document.addEventListener("DOMContentLoaded", function() {
       const isExpanded = navToggle.getAttribute("aria-expanded") === "true";
       navToggle.setAttribute("aria-expanded", !isExpanded);
       menuItems.setAttribute("aria-expanded", !isExpanded);
-      menuItems.style.display = menuItems.style.display === 'flex' ? 'none' : 'flex';
   }
 
   navToggle.addEventListener('click', toggleHamburger);
 
   const element = document.getElementById('typing-effect');
+  if (!element) return; // Only the homepage has the typing effect
+
   let phrases = [
-      { text: "Search Engine Optimization specialist", font: "'Courier New', Courier, monospace" },
+      { text: "SEO wizard 🧙", font: "'Courier New', Courier, monospace" },
       { text: "Digital polymath", font: "'Times New Roman', Times, serif" },
-      { text: "Aspiring developer", font: "'Arial', sans-serif" },
-      { text: "SEO Wizard 🧙‍♂️", font: "'Courier New', Courier, monospace" },
-      { text: "Content publisher", font: "'Times New Roman', Times, serif" },
       { text: "Cross-department wrangler", font: "'Arial', sans-serif" },
+      { text: "Former staff writer", font: "'Times New Roman', Times, serif" },
       { text: "Lover of pasta", font: "'Arial', sans-serif" }
   ];
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      element.textContent = phrases[phrases.length - 1].text;
+      element.style.animation = 'none';
+      element.style.border = 'none';
+      return;
+  }
+
+  // Split by character so an emoji is never typed in halves
+  phrases.forEach(phrase => { phrase.text = Array.from(phrase.text); });
 
   let phraseIndex = 0;
   let letterIndex = 0;

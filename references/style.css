@@ -78,6 +78,13 @@ body, html {
 }
 
 /* Rotating Paragraphs */
+.references-heading {
+    margin: 0 0 20px;
+    font-size: inherit;
+    font-style: italic;
+    text-align: left;
+}
+
 .rotating-text {
     font-family: Lato, sans-serif;
     font-weight: 600;
